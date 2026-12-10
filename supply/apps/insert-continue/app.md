@@ -12,8 +12,8 @@
 | **Subtitle** | Arcade Mini Games |
 | **URL slug** | insert-continue |
 | **Tagline** | Retro gaming in your pocket, no coins required. Original arcade mini games. |
-| **Status** | beta (closed testing live on Google Play for invited testers; not publicly available; no store link until production) |
-| **Short description** | Insert Continue is a pocket arcade cabinet: original mini games, a green-screen glow, and a bank of honest blips and bleeps. Closed testing is live on Google Play for invited testers. It is not publicly available yet. When you play, you pick a game, play a round, and chase a high score on your own phone — offline, with no account. |
+| **Status** | live (1.0.0 on Google Play and the App Store, 2026-12-11) |
+| **Short description** | Insert Continue is a pocket arcade cabinet: original mini games, a green-screen glow, and a bank of honest blips and bleeps. Available on Google Play and the App Store. When you play, you pick a game, play a round, and chase a high score on your own phone — offline, with no account. |
 
 ---
 
@@ -21,8 +21,8 @@
 
 | Label | URL |
 |-------|-----|
-| Google Play | None yet — add only when a real store URL exists |
-| App Store | None yet |
+| Google Play | https://play.google.com/store/apps/details?id=com.insertcontinue.arcade |
+| App Store | https://apps.apple.com/app/insert-continue/id6839803928 |
 | Support email | pageandportal@gmail.com |
 
 ---
@@ -60,27 +60,28 @@
 
 ### Feature 6 — Fair play
 
-- **Description:** Free to play, with ads only between games — never in the middle of a round. In some games you can choose to watch a short ad to continue a run, once per run. There is a one-off Remove ads purchase. This is not an emulator and not a set of licensed remakes.
+- **Description:** Free to play, with ads only between games — never in the middle of a round. In some games you can choose to watch a short ad to continue a run, once per run. This is not an emulator and not a set of licensed remakes.
+- **Note:** The one-off Remove ads purchase is not live yet, so this card does not mention it. It stays on the roadmap as planned.
 
 ---
 
 ## Roadmap
 
-*Site lanes: **In testing** (`now`), **On the bench** (`next`), **After launch** (`later`), **One-off purchase** (`purchase`). `now` was renamed from Ready for launch when closed testing started (James, 2026-11-25). The public Google Play launch remains the line before After launch (James, 2026-11-02). Remove ads is not in that timeline (James, 2026-11-22).*
+*Site lanes: **Released** (`now`, grouped under **v1.0**), **On the bench** (`next`, empty and hidden), **After launch** (`later`), **One-off purchase** (`purchase`). `now` was renamed from In testing when 1.0.0 went public (James, 2026-12-11). The public launch is the line before After launch. Remove ads is not in that timeline (James, 2026-11-22) and is not live.*
 
-### In testing
+### Released
 
 | Feature | Status | Notes |
 |---------|--------|--------|
-| Closed testing on Google Play | In progress | Closed testing is live; invited testers can install from Play and help shake out the build before launch. Closed-test version 0.9.0; production go-live holds 1.0.0 (not stated on the public page) |
-| Arcade cabinet interface | Ready | Phosphor-green display, optional scanlines, central hub for launching each game; built and working in testing |
-| Local high-score tables | Ready | Three-letter initials, stored only on the phone; working in every finished game in testing |
-| Paddle & Pixel | Ready | First game, finished and playable on a phone in testing |
-| Neon Snake | Ready | Second game, finished and playable on a phone in testing; three speeds, walls or wrap-around |
-| Brick Buster | Ready | Third game, finished and playable on a phone in testing; ten hand-built brick layouts, three lives, one ball, no power-ups; endless mode loops the layouts, faster each time round |
-| Formation Fire | Ready | Fourth game, finished and playable on a phone in testing; eight waves of descending drones, tougher drones from wave four; endless mode loops the waves, faster each time round |
-| Lane Hopper | Ready | Fifth game, finished and playable on a phone in testing; get the rabbits across roads, railway tracks, a sinking marsh and a river into all five homes before the clock runs out; endless mode keeps going, faster each level |
-| Shattered Earth | Ready | Sixth game, finished and playable on a phone in testing; turn-based artillery duel; angle, power and shifting wind; blast through hills and ruins; shop between rounds; first to three wins |
+| Available on Google Play and the App Store | Released | Out on Android and iPhone, released on both stores together. Public heading `v1.0`. |
+| Arcade cabinet interface | Released | Phosphor-green display, optional scanlines, central hub for launching each game. |
+| Local high-score tables | Released | Three-letter initials, stored only on the phone. |
+| Paddle & Pixel | Released | Side-on paddle duel against the computer. First to seven wins. |
+| Neon Snake | Released | Three speeds, walls or wrap-around. |
+| Brick Buster | Released | Ten hand-built brick layouts, three lives, one ball, no power-ups; endless mode loops the layouts, faster each time round. |
+| Formation Fire | Released | Eight waves of descending drones, tougher drones from wave four; endless mode loops the waves, faster each time round. |
+| Lane Hopper | Released | Get the rabbits across roads, railway tracks, a sinking marsh and a river into all five homes before the clock runs out; endless mode keeps going, faster each level. |
+| Shattered Earth | Released | Turn-based artillery duel; angle, power and shifting wind; blast through hills and ruins; shop between rounds; first to three wins. |
 
 ### On the bench
 
@@ -88,9 +89,10 @@
 
 ### After launch
 
+iPhone release left this lane when 1.0.0 shipped (2026-12-11). No iPad version planned (James, 2026-11-25 — no iPad for testing).
+
 | Feature | Status | Notes |
 |---------|--------|--------|
-| iPhone release | Planned | Same release window as Android, after it; no date. No iPad version planned (James, 2026-11-25 — no iPad for testing). |
 | Additional screen colours | Planned | Optional single-hue colours (amber, red, cyan, purple, gold) and a pack, then later two-tone and multicolour themes; green and white remain free. No prices on the public page. |
 | New original games | Planned | Do not name or count |
 
@@ -111,11 +113,11 @@ _Roadmap tiles reworded 2026-10-31 for a more professional tone (owner request).
 | `logo-icon.png` | 512×512 square icon (home card, app hero) | Stacked INSERT / CONTINUE in Press Start 2P, `#33FF66` on `#040A06`, inset border, bright cursor block. Checked at 72×72. |
 | `hero-banner.png` | 2200×880 app hero | Single-line wordmark + static cursor block, `ARCADE MINI GAMES` line, subtle scanlines, light vignette. Wordmark kept narrow enough for the mobile crop. |
 | `render-graphics.py` | Regenerates icon, hero and `share-card.png` | `python render-graphics.py` — reads fonts from the Insert Continue game repo; type is baked in, so no font files ship with the site. |
-| `screenshots/01–05-*.png` | In-development screenshots (page Screenshots section) | Half-size web copies (540×1200 portrait, 1200×540 landscape) of `E:\Tools\Godot\builds\web-shots\` (owner-supplied 2026-11-01): hub, pre-match, Paddle & Pixel in play, initials entry, results table. Captioned as an in-development build. |
+| `screenshots/01–05-*.png` | Screenshots (page Screenshots section) | Half-size web copies (540×1200 portrait, 1200×540 landscape) of `E:\Tools\Godot\builds\web-shots\` (owner-supplied 2026-11-01): hub, pre-match, Paddle & Pixel in play, initials entry, results table. |
 | `screenshots/06–10-*.png` | Game shots in the upright row with the hub and pre-match (page Screenshots section) | 720×1600 copies of `E:\Tools\Godot\builds\website-shots\` (owner-supplied 2026-11-02): Neon Snake, Brick Buster, Formation Fire (captured while still being built; captioned as finished from 2026-11-03). Lane Hopper added 2026-11-03 (`lane_hopper.png`, level 3 Classic; re-saved as a 256-colour PNG, 166 KB → 71 KB; spare `lane_hopper_alt.png` not used). Hub replaced 2026-11-03 with `hub.png` (all six games, no Soon tiles; 720×1600). Shattered Earth added 2026-11-03 (`shattered_earth.png`, 1600×720, fourth landscape shot; spare `shattered_earth_alt.png` not used). All re-saved as 256-colour PNGs. |
 
 - [x] Icon and hero (stylised, code-drawn)
-- [x] In-development screenshots — added at owner request 2026-11-01 (brief said wait for a release build); swap for release-build screens when they exist
+- [x] Screenshots — added at owner request 2026-11-01. The public note no longer calls them a test build (removed 2026-12-11 with the 1.0.0 publish). The files are still those earlier captures.
 
 ---
 
@@ -142,5 +144,5 @@ _Roadmap tiles reworded 2026-10-31 for a more professional tone (owner request).
 ## Notes for agents
 
 - No famous game, character, or studio names; no emulator / ROM / remake wording; no game counts; no prices; no ads SDK or analytics talk. See the source brief § “Copy you must not write”.
-- Do not claim the other five games are playable today.
-- Add the Play button only when a real store URL exists.
+- All six games are in the released 1.0.0 build.
+- Store buttons use the live Play and App Store listings (added 2026-12-11).

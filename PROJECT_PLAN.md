@@ -4,7 +4,7 @@
 **Purpose:** Clean, modern developer hub with a dedicated page per app  
 **Hosting:** GitHub Pages (static site)  
 **Repository:** [github.com/pageandportal/pageandportal](https://github.com/pageandportal/pageandportal)  
-**Last updated:** 2026-07-26
+**Last updated:** 2026-12-11
 
 ---
 
@@ -35,7 +35,7 @@ App list: [`apps.inventory.json`](apps.inventory.json) and `supply/apps/<slug>/`
 | Commander Vault | `commander-vault` | Track all 32 Commander colour identities — one deck at a time. | live (Google Play + App Store) | [`supply/apps/commander-vault/`](supply/apps/commander-vault/) |
 | SparkClass | `sparkclass` | Class-centred practice for NZ electrical learners — from pre-trade through apprenticeship. | coming soon (hidden from home) | [`supply/apps/sparkclass/`](supply/apps/sparkclass/) |
 | Portal Pages Times Tables | `portal-pages-times-tables` | Learn and practise times tables 2–12 — calm, offline, and free. | coming soon | [`supply/apps/portal-pages-times-tables/`](supply/apps/portal-pages-times-tables/) |
-| Insert Continue | `insert-continue` | Retro gaming in your pocket, no coins required. Original arcade mini games. | beta (closed testing) | [`supply/apps/insert-continue/`](supply/apps/insert-continue/) |
+| Insert Continue | `insert-continue` | Retro gaming in your pocket, no coins required. Original arcade mini games. | live (Google Play + App Store) | [`supply/apps/insert-continue/`](supply/apps/insert-continue/) |
 
 **Pilot app:** **Commander Vault** — content migrated from [Google Sites](https://sites.google.com/view/commander-vault/home) into `supply/apps/commander-vault/` (2026-05-23). **v2.0.0 live on Google Play and the App Store (iPhone)** (2026-11-26); donate link still pending.
 
@@ -48,7 +48,7 @@ App list: [`apps.inventory.json`](apps.inventory.json) and `supply/apps/<slug>/`
 - `/apps/portal-pages-times-tables/`
 - `/apps/insert-continue/`
 
-**Insert Continue:** pocket arcade of original mini games (Godot, Android first). Page added 2026-10-31 from the app repo’s `docs/website-page-brief.md`. Status **beta** — closed testing live on Play for invited testers (not public; no store link until production). Privacy at `/apps/insert-continue/privacy/`; data deletion at `/apps/insert-continue/data-deletion/`.
+**Insert Continue:** pocket arcade of original mini games (Godot). Page added 2026-10-31 from the app repo’s `docs/website-page-brief.md`. Status **live** — 1.0.0 on Google Play and the App Store (2026-12-11). Privacy at `/apps/insert-continue/privacy/`; data deletion at `/apps/insert-continue/data-deletion/`.
 
 ---
 
@@ -237,7 +237,7 @@ Agents own bumps in `version.properties` when user-visible work ships or a Play 
 - [x] **Features / roadmap / intro** — locked copy from Insert Continue `docs/website-page-brief.md` (2026-10-31)
 - [x] **Graphics** — code-drawn green CRT icon + hero (`render-graphics.py`); real screenshots when a release build exists
 - [x] **Privacy policy** — hosted at `/apps/insert-continue/privacy/` from IC `docs/website-supply/legal/privacy.md` (revised 24 November 2026)
-- [ ] **Google Play link** — add the store button only when a real listing URL exists
+- [x] **Store links** — Google Play and App Store buttons added with the 1.0.0 publish (2026-12-11)
 
 ### Site-wide optional (recommended)
 
@@ -285,6 +285,7 @@ Plain text, YAML, or Markdown is ideal. Word docs are fine if you paste content 
 
 | Date | Task | Note |
 |------|------|------|
+| 2026-12-11 | Insert Continue roadmap: 1.0.0 live | Published the IC agent's uncommitted edit: **In testing** → **Released** under **v1.0** (both stores, cabinet, high scores, six games, all shipped). iPhone release left After launch. Knock-on: status `live`, intro names both stores, test-build screenshot note removed, Fair play no longer claims a Remove ads purchase (still planned on the roadmap). Play + App Store buttons. Supply mirrored → v0.12.34 |
 | 2026-11-26 | Commander Vault post-iOS tidy | Inventory + plan now say Play + App Store; `appStoreUrl` on inventory; “Stay up to date” names Android Play update and iPhone App Store (CV `public-roadmap.yaml` matched) → v0.12.33 |
 | 2026-11-26 | Commander Vault store CTAs stacked | Play then App Store one above the other (was side by side) → v0.12.32 |
 | 2026-11-26 | Commander Vault App Store celebrate CTA | Hero shows Play + **Get it on the App Store**; App Store button reuses coming-soon shimmer + sparks for launch → v0.12.31 |
@@ -405,10 +406,10 @@ Plain text, YAML, or Markdown is ideal. Word docs are fine if you paste content 
 - [x] Feature items render (text-only; no feature screenshots yet) — owner verified 2026-05-23
 - [ ] Commander Vault — status badge shows `live`
 - [ ] Commander Vault — roadmap shows three lanes: **Released** (14 cards, no status chips; first cards of all three lanes level), grouped under **v1.3** (4) and **v1.2** (1), with **v1.1** (9) behind “Show 9 more”), **v2.0.0 — iOS Release** (iPhone release in progress, iCloud backup planned), **Planned** (5, iPad layout last); mobile swipes between lanes
-- [ ] Insert Continue — home card (beta badge, green subtitle, square CRT icon readable); app page has no Play button, no banner; intro says closed test submitted / not public; Privacy and Data deletion footer links open `/apps/insert-continue/privacy/` and `/apps/insert-continue/data-deletion/`; hero wordmark not cropped on a phone
+- [ ] Insert Continue — home card (live badge, green subtitle, square CRT icon readable); app page badge **live**; **Get it on Google Play** and **Get it on the App Store** open the live listings; intro says available on both stores; Privacy and Data deletion footer links open `/apps/insert-continue/privacy/` and `/apps/insert-continue/data-deletion/`; hero wordmark not cropped on a phone
 - [ ] Insert Continue — privacy (Last updated 24 November 2026) covers who/where (Page & Portal, Nelson NZ), local scores/settings, AdMob, Firebase Analytics/Crashlytics (random app identifier, not name/email), Play Billing, UMP/personalised-ads geography, Share usage data switch, Your rights, under-13 contact, overseas processing incl. United States
 - [ ] Insert Continue — data deletion page explains email request subject, local clear/uninstall, email correspondence, Google-held ads/analytics/crash data, and Play purchases
-- [ ] Insert Continue — roadmap lanes **In testing** (Closed testing on Google Play in progress, then 8 ready: cabinet, high scores, all six games), **On the bench** hidden while empty, **After launch** (3 planned), **One-off purchase** (Remove ads); Fair play and Remove ads say one-off purchase with no timing; no Play store link until production
+- [ ] Insert Continue — roadmap lanes **Released** (v1.0 heading, 9 shipped cards, no status chips: both stores, cabinet, high scores, six games), **On the bench** hidden while empty, **After launch** (additional colours, new games), **One-off purchase** (Remove ads, planned); Fair play does not mention Remove ads; no test-build screenshot note
 - [ ] Insert Continue — Screenshots on a PC: one row of six upright shots (new hub showing all six games, pre-match, Neon Snake, Brick Buster, Formation Fire, Lane Hopper) above four landscape shots (three Paddle & Pixel, then Shattered Earth), edges level; mid-width screens show the landscapes two by two; on a phone, upright shots in pairs and landscapes full width; the viewer counts 1–10 left to right
 - [ ] Insert Continue — Screenshots section between Features and Roadmap: five shots in play order with captions and the in-development note; desktop phone shots and landscape stack end level; on a phone the two upright shots sit side by side
 - [ ] Roadmap “Show N more” toggle opens/closes with mouse, touch, and keyboard (Tab to it, Enter/Space); focus outline visible
@@ -428,7 +429,7 @@ Plain text, YAML, or Markdown is ideal. Word docs are fine if you paste content 
 - [ ] SparkClass — privacy and terms at `/apps/sparkclass/{privacy,terms}`
 - [ ] SparkClass — status badge shows `coming soon`; no public app URL / Open CTA until owner ready
 - [ ] SparkClass — footer shows “Coming soon” as non-link placeholder
-- [ ] Store/repo links work — Commander Vault Play + App Store URLs live (2026-11-26); Insert Continue none until production; SparkClass web URL live
+- [ ] Store/repo links work — Commander Vault Play + App Store URLs live (2026-11-26); Insert Continue Play + App Store URLs live (2026-12-11); SparkClass web URL live
 
 ### Deploy & meta
 

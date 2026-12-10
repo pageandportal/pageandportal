@@ -3,13 +3,12 @@ name: Insert Continue
 pageTitle: Insert Continue — Retro Arcade Mini Games
 subtitle: Arcade Mini Games
 tagline: Retro gaming in your pocket, no coins required. Original arcade mini games.
-status: beta
+status: live
 description: >-
   Insert Continue is a pocket arcade cabinet: original mini games, a green-screen
-  glow, and a bank of honest blips and bleeps. Closed testing is live on Google
-  Play for invited testers. It is not publicly available yet. When you play, you
-  pick a game, play a round, and chase a high score on your own phone — offline,
-  with no account.
+  glow, and a bank of honest blips and bleeps. Available on Google Play and the
+  App Store. When you play, you pick a game, play a round, and chase a high score
+  on your own phone — offline, with no account.
 accentColor: '#33FF66'
 accentColorSecondary: '#9CFF9C'
 icon: apps/insert-continue/icon.webp
@@ -20,6 +19,10 @@ shareImage: apps/insert-continue/share.png
 supportEmail: pageandportal@gmail.com
 donateUseGlobal: false
 links:
+  - label: Get it on Google Play
+    url: https://play.google.com/store/apps/details?id=com.insertcontinue.arcade
+  - label: Get it on the App Store
+    url: https://apps.apple.com/app/insert-continue/id6839803928
   - label: Support
     url: mailto:pageandportal@gmail.com
 legalPages:
@@ -55,9 +58,7 @@ features:
     description: >-
       Free to play, with ads only between games — never in the middle of a round.
       In some games you can choose to watch a short ad to continue a run, once per
-      run. There is a one-off Remove ads purchase. This is not an emulator
-      and not a set of licensed remakes.
-screenshotsNote: Captured from a test build. Screens may still change.
+      run. This is not an emulator and not a set of licensed remakes.
 screenshots:
   - src: apps/insert-continue/screenshots/01-hub.png
     width: 720
@@ -132,56 +133,59 @@ screenshots:
     caption: Shattered Earth. Set the angle and power, read the wind, and bring the ground down under the other tank.
 roadmap:
   - id: now
-    label: In testing
+    label: Released
     items:
-      - title: Closed testing on Google Play
-        description: Closed testing is live. Invited testers can install from Play and help shake out the build before launch.
-        status: in-progress
+      - title: Available on Google Play and the App Store
+        description: Insert Continue is out on Android and iPhone, released on both stores together.
+        status: shipped
+        release: v1.0
       - title: Arcade cabinet interface
-        description: A phosphor-green display with optional scanlines, and a central hub for launching each game. Built and working in testing.
-        status: ready
+        description: A phosphor-green display with optional scanlines, and a central hub for launching each game.
+        status: shipped
+        release: v1.0
       - title: Local high-score tables
-        description: Cabinet-style score tables with three-letter initials, stored only on your phone. Working in every finished game in testing.
-        status: ready
+        description: Cabinet-style score tables with three-letter initials, stored only on your phone.
+        status: shipped
+        release: v1.0
       - title: Paddle & Pixel
-        description: The first game, finished and playable on a phone in testing.
-        status: ready
+        description: A side-on paddle duel against the computer. First to seven wins.
+        status: shipped
+        release: v1.0
       - title: Neon Snake
-        description: The second game, finished and playable on a phone in testing — three speeds, with walls or wrap-around edges.
-        status: ready
+        description: Three speeds, with walls or wrap-around edges.
+        status: shipped
+        release: v1.0
       - title: Brick Buster
         description: >-
-          The third game, finished and playable on a phone in testing — ten hand-built
-          brick layouts, three lives, one ball, no power-up circus. Plus an endless mode
-          that loops the layouts, faster each time round.
-        status: ready
+          Ten hand-built brick layouts, three lives, one ball, no power-up circus. Plus
+          an endless mode that loops the layouts, faster each time round.
+        status: shipped
+        release: v1.0
       - title: Formation Fire
         description: >-
-          The fourth game, finished and playable on a phone in testing — hold the line
-          against eight waves of descending drones, with tougher drones from wave four.
-          Plus an endless mode that loops the waves, faster each time round.
-        status: ready
+          Hold the line against eight waves of descending drones, with tougher drones
+          from wave four. Plus an endless mode that loops the waves, faster each time round.
+        status: shipped
+        release: v1.0
       - title: Lane Hopper
         description: >-
-          The fifth game, finished and playable on a phone in testing — get the rabbits
-          across roads, railway tracks, a sinking marsh and a river, into all five homes
-          before the clock runs out. Plus an endless mode that keeps going, faster each level.
-        status: ready
+          Get the rabbits across roads, railway tracks, a sinking marsh and a river, into
+          all five homes before the clock runs out. Plus an endless mode that keeps going,
+          faster each level.
+        status: shipped
+        release: v1.0
       - title: Shattered Earth
         description: >-
-          The sixth game, finished and playable on a phone in testing — a turn-based
-          artillery duel: set the angle and power, read the shifting wind, blast through
-          hills and ruins, and shop between rounds. First to three wins.
-        status: ready
+          A turn-based artillery duel: set the angle and power, read the shifting wind,
+          blast through hills and ruins, and shop between rounds. First to three wins.
+        status: shipped
+        release: v1.0
   - id: next
     label: On the bench
     items: []
   - id: later
     label: After launch
     items:
-      - title: iPhone release
-        description: Following the Android launch, within the same release window.
-        status: planned
       - title: Additional screen colours
         description: Optional single-hue display colours (amber, red, cyan, purple, gold) and a pack, then later two-tone and multicolour themes. Green and white remain free.
         status: planned

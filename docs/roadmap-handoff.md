@@ -128,12 +128,12 @@ Insert Continue has no roadmap file in its own repo. Its agents may edit **only*
 
 | Lane `id` | Label | Contents |
 |-----------|-------|----------|
-| `now` | `In testing` | Closed-test / pre-public work. May mix `in-progress` (e.g. closed testing on Play) with finished games still labelled `ready`. Renamed from Ready for launch when closed testing began (James, 2026-11-25). |
+| `now` | `Released` | Shipped v1.0 work: both stores, the cabinet, high-score tables, and each game. Renamed from In testing when 1.0.0 went public (James, 2026-12-11). |
 | `next` | `On the bench` | Work not finished yet (`in-progress` / `planned`). Hidden while empty. |
-| `later` | `After launch` | After the public Google Play launch (`planned`). Not the Remove ads card. |
-| `purchase` | `One-off purchase` | Remove ads only. Say there is a one-off purchase. Do not say when (`planned`) |
+| `later` | `After launch` | After the public launch (`planned`). iPhone release left this lane when it shipped with 1.0.0. Not the Remove ads card. |
+| `purchase` | `One-off purchase` | Remove ads only, still planned. Do not say when. Do not claim the purchase exists on a feature card until it is live. |
 
-Move a card across when its status changes. The public Google Play launch is the line between the first lanes and **After launch**, not a card. Remove ads is its own lane so the page does not time that purchase (James, 2026-11-22). After public launch, `now` becomes `Released` with `shipped` items, as on Commander Vault. Do not add a Play store link or `live` badge until James says production is up.
+Move a card across when its status changes. The public launch is the line between the first lanes and **After launch**, not a card. Remove ads is its own lane so the page does not time that purchase (James, 2026-11-22). `now` is **Released** with `shipped` items, as on Commander Vault. Store links and the `live` badge went on with the 1.0.0 publish (James, 2026-12-11).
 
 Copy rules for Insert Continue roadmap items come from Insert Continue `docs/website-page-brief.md`: no famous game, character or studio names; no game counts or prices; no ads SDK or analytics wording; say "in testing" for anything not yet released.
 
