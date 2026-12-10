@@ -181,16 +181,37 @@ roadmap:
         status: shipped
         release: v1.0
   - id: next
-    label: On the bench
-    items: []
-  - id: later
-    label: After launch
+    label: Next update
     items:
-      - title: Additional screen colours
-        description: Optional single-hue display colours (amber, red, cyan, purple, gold) and a pack, then later two-tone and multicolour themes. Green and white remain free.
+      - title: How-to-play cards
+        description: A short card before each game with the goal, the rules and the controls, which you can turn off once you know them.
+        status: planned
+      - title: Two players, one device
+        description: Play a friend on the same phone or tablet, starting with Shattered Earth (take turns) and Paddle & Pixel (head to head).
+        status: planned
+      - title: Your stats
+        description: Games played, time played, your best in each game and your favourite, all kept on your phone.
+        status: planned
+      - title: Clearer game screens
+        description: Wave and level labels in the games that have them, a one-line summary on each hub tile, and a featured game of the day.
+        status: planned
+  - id: later
+    label: Coming after that
+    items:
+      - title: Screen colours and a shop
+        description: Optional single-hue display colours (amber, red, cyan, purple, gold) and a pack, in a new shop screen, then later two-tone and multicolour themes. Green and white remain free.
+        status: planned
+      - title: Daily and weekly challenges
+        description: Fresh goals across the games each day and each week, a daily check-in streak, achievements and a player level. Still offline, and never any reminder notifications.
         status: planned
       - title: New original games
         description: More games added to the cabinet over time.
+        status: planned
+      - title: More two-player games
+        description: Take-turns play for Brick Buster, Formation Fire and Lane Hopper, and two snakes at once in Neon Snake.
+        status: planned
+      - title: Online leaderboards
+        description: Optional worldwide score tables through your phone's games service. Your local tables stay, and playing will never need an account.
         status: planned
   - id: purchase
     label: One-off purchase

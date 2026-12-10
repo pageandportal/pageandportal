@@ -67,7 +67,7 @@
 
 ## Roadmap
 
-*Site lanes: **Released** (`now`, grouped under **v1.0**), **On the bench** (`next`, empty and hidden), **After launch** (`later`), **One-off purchase** (`purchase`). `now` was renamed from In testing when 1.0.0 went public (James, 2026-12-11). The public launch is the line before After launch. Remove ads is not in that timeline (James, 2026-11-22) and is not live.*
+*Site lanes: **Released** (`now`, grouped under **v1.0**), **Next update** (`next`), **Coming after that** (`later`), **One-off purchase** (`purchase`). `next` was **On the bench** and `later` was **After launch** until the post-1.0 plan landed (2026-12-11). Remove ads is not in that timeline (James, 2026-11-22) and is not live.*
 
 ### Released
 
@@ -83,18 +83,26 @@
 | Lane Hopper | Released | Get the rabbits across roads, railway tracks, a sinking marsh and a river into all five homes before the clock runs out; endless mode keeps going, faster each level. |
 | Shattered Earth | Released | Turn-based artillery duel; angle, power and shifting wind; blast through hills and ruins; shop between rounds; first to three wins. |
 
-### On the bench
-
-*(empty — the lane stays in frontmatter so the next item can land here)*
-
-### After launch
-
-iPhone release left this lane when 1.0.0 shipped (2026-12-11). No iPad version planned (James, 2026-11-25 — no iPad for testing).
+### Next update
 
 | Feature | Status | Notes |
 |---------|--------|--------|
-| Additional screen colours | Planned | Optional single-hue colours (amber, red, cyan, purple, gold) and a pack, then later two-tone and multicolour themes; green and white remain free. No prices on the public page. |
+| How-to-play cards | Planned | A short card before each game with the goal, the rules and the controls, which you can turn off once you know them. |
+| Two players, one device | Planned | Play a friend on the same phone or tablet, starting with Shattered Earth (take turns) and Paddle & Pixel (head to head). |
+| Your stats | Planned | Games played, time played, your best in each game and your favourite, all kept on the phone. |
+| Clearer game screens | Planned | Wave and level labels in the games that have them, a one-line summary on each hub tile, and a featured game of the day. |
+
+### Coming after that
+
+No separate iPad app (James, 2026-11-25). Same-device two-player on a phone or tablet is in **Next update**.
+
+| Feature | Status | Notes |
+|---------|--------|--------|
+| Screen colours and a shop | Planned | Optional single-hue colours (amber, red, cyan, purple, gold) and a pack, in a new shop screen, then later two-tone and multicolour themes. Green and white remain free. No prices on the public page. |
+| Daily and weekly challenges | Planned | Fresh goals across the games each day and each week, a daily check-in streak, achievements and a player level. Still offline, and never any reminder notifications. |
 | New original games | Planned | Do not name or count |
+| More two-player games | Planned | Take-turns play for Brick Buster, Formation Fire and Lane Hopper, and two snakes at once in Neon Snake. |
+| Online leaderboards | Planned | Optional worldwide score tables through the phone's games service. Local tables stay, and playing will never need an account. Do not name the games service. |
 
 ### One-off purchase
 
