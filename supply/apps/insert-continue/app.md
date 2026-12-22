@@ -87,10 +87,10 @@
 
 | Feature | Status | Notes |
 |---------|--------|--------|
-| How-to-play cards | Planned | A short card before each game with the goal, the rules and the controls, which you can turn off once you know them. |
-| Two players, one device | Planned | Play a friend on the same phone or tablet, starting with Shattered Earth (take turns) and Paddle & Pixel (head to head). |
-| Your stats | Planned | Games played, time played, your best in each game and your favourite, all kept on the phone. |
-| Clearer game screens | Planned | Wave and level labels in the games that have them, a one-line summary on each hub tile, and a featured game of the day. |
+| How-to-play cards | Ready | In testing until 1.1 is on the stores. A short card before each game with the goal, the rules and the controls, which you can turn off once you know them. |
+| Two players, one device | Ready | In testing. Same phone or tablet. Take turns in Shattered Earth, or head to head in Paddle & Pixel. Two-player matches stay off the score tables. |
+| Your stats and name | Ready | In testing. Games played, time played, best in each game, favourite, streaks, kept on the phone. Initials become the player name. |
+| Clearer game screens | Ready | In testing. Wave and level labels, a one-line summary on each hub tile, a featured game of the day, and a privacy link on the hub. |
 
 ### Coming after that
 

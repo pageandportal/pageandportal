@@ -184,17 +184,17 @@ roadmap:
     label: Next update
     items:
       - title: How-to-play cards
-        description: A short card before each game with the goal, the rules and the controls, which you can turn off once you know them.
-        status: planned
+        description: In testing. A short card before each game with the goal, the rules and the controls, which you can turn off once you know them.
+        status: ready
       - title: Two players, one device
-        description: Play a friend on the same phone or tablet, starting with Shattered Earth (take turns) and Paddle & Pixel (head to head).
-        status: planned
-      - title: Your stats
-        description: Games played, time played, your best in each game and your favourite, all kept on your phone.
-        status: planned
+        description: In testing. Play a friend on the same phone or tablet. Take turns in Shattered Earth, or go head to head in Paddle & Pixel. Two-player matches stay off the score tables.
+        status: ready
+      - title: Your stats and name
+        description: In testing. Games played, time played, your best in each game, your favourite and your streaks, all kept on your phone. Your initials become your player name.
+        status: ready
       - title: Clearer game screens
-        description: Wave and level labels in the games that have them, a one-line summary on each hub tile, and a featured game of the day.
-        status: planned
+        description: In testing. Wave and level labels in the games that have them, a one-line summary on each hub tile, a featured game of the day, and a privacy link on the hub.
+        status: ready
   - id: later
     label: Coming after that
     items:
