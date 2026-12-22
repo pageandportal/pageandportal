@@ -52,8 +52,16 @@ features:
     description: >-
       Classic phosphor green, with a plain white screen if you prefer. Subtle
       scanlines and a light vignette, and a mute button that means it.
+  - title: A clearer hub
+    description: A one-line summary on each game, a featured game of the day, wave and level labels where a game has them, and a privacy link on the hub.
   - title: High scores stay on the phone
-    description: Cabinet-style local tables. Three-letter initials. Your scores are never uploaded.
+    description: Cabinet-style local tables. Three-letter initials, which also show as your player name. Your scores are never uploaded.
+  - title: How to play
+    description: A short card before each game with the goal, the rules and the controls. You can turn it off once you know them.
+  - title: Two players, one device
+    description: Play a friend on the same phone or tablet. Take turns in Shattered Earth, or go head to head in Paddle & Pixel. Two-player matches stay off the score tables.
+  - title: Your stats
+    description: Games played, time played, your best in each game, your favourite and your streaks, all kept on your phone.
   - title: Fair play
     description: >-
       Free to play, with ads only between games — never in the middle of a round.
@@ -135,6 +143,22 @@ roadmap:
   - id: now
     label: Released
     items:
+      - title: How-to-play cards
+        description: A short card before each game with the goal, the rules and the controls, which you can turn off once you know them.
+        status: shipped
+        release: v1.1
+      - title: Two players, one device
+        description: Play a friend on the same phone or tablet. Take turns in Shattered Earth, or go head to head in Paddle & Pixel. Two-player matches stay off the score tables.
+        status: shipped
+        release: v1.1
+      - title: Your stats and name
+        description: Games played, time played, your best in each game, your favourite and your streaks, all kept on your phone. Your initials become your player name.
+        status: shipped
+        release: v1.1
+      - title: Clearer game screens
+        description: Wave and level labels in the games that have them, a one-line summary on each hub tile, a featured game of the day, and a privacy link on the hub.
+        status: shipped
+        release: v1.1
       - title: Available on Google Play and the App Store
         description: Insert Continue is out on Android and iPhone, released on both stores together.
         status: shipped
@@ -182,19 +206,7 @@ roadmap:
         release: v1.0
   - id: next
     label: Next update
-    items:
-      - title: How-to-play cards
-        description: In testing. A short card before each game with the goal, the rules and the controls, which you can turn off once you know them.
-        status: ready
-      - title: Two players, one device
-        description: In testing. Play a friend on the same phone or tablet. Take turns in Shattered Earth, or go head to head in Paddle & Pixel. Two-player matches stay off the score tables.
-        status: ready
-      - title: Your stats and name
-        description: In testing. Games played, time played, your best in each game, your favourite and your streaks, all kept on your phone. Your initials become your player name.
-        status: ready
-      - title: Clearer game screens
-        description: In testing. Wave and level labels in the games that have them, a one-line summary on each hub tile, a featured game of the day, and a privacy link on the hub.
-        status: ready
+    items: []
   - id: later
     label: Coming after that
     items:

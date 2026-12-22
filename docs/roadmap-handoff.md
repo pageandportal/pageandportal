@@ -128,8 +128,8 @@ Insert Continue has no roadmap file in its own repo. Its agents may edit **only*
 
 | Lane `id` | Label | Contents |
 |-----------|-------|----------|
-| `now` | `Released` | Shipped v1.0 work: both stores, the cabinet, high-score tables, and each game. Renamed from In testing when 1.0.0 went public (James, 2026-12-11). |
-| `next` | `Next update` | The next public update (`planned` until work starts). Was **On the bench** until the post-1.0 plan (2026-12-11). Hidden while empty. |
+| `now` | `Released` | Shipped work, newest store version first. **v1.1** (how-to-play, two players on one device, stats and name, clearer screens) then **v1.0**. |
+| `next` | `Next update` | The next public update. Hidden while empty. Empty again after 1.1 shipped (2026-12-23). |
 | `later` | `Coming after that` | Later planned work. Was **After launch**. Not the Remove ads card. |
 | `purchase` | `One-off purchase` | Remove ads only, still planned. Do not say when. Do not claim the purchase exists on a feature card until it is live. |
 

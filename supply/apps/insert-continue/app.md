@@ -54,11 +54,27 @@
 
 - **Description:** Classic phosphor green, with a plain white screen if you prefer. Subtle scanlines and a light vignette, and a mute button that means it.
 
-### Feature 5 — High scores stay on the phone
+### Feature 5 — A clearer hub
 
-- **Description:** Cabinet-style local tables. Three-letter initials. Your scores are never uploaded.
+- **Description:** A one-line summary on each game, a featured game of the day, wave and level labels where a game has them, and a privacy link on the hub.
 
-### Feature 6 — Fair play
+### Feature 6 — High scores stay on the phone
+
+- **Description:** Cabinet-style local tables. Three-letter initials, which also show as your player name. Your scores are never uploaded.
+
+### Feature 7 — How to play
+
+- **Description:** A short card before each game with the goal, the rules and the controls. You can turn it off once you know them.
+
+### Feature 8 — Two players, one device
+
+- **Description:** Play a friend on the same phone or tablet. Take turns in Shattered Earth, or go head to head in Paddle & Pixel. Two-player matches stay off the score tables.
+
+### Feature 9 — Your stats
+
+- **Description:** Games played, time played, your best in each game, your favourite and your streaks, all kept on your phone.
+
+### Feature 10 — Fair play
 
 - **Description:** Free to play, with ads only between games — never in the middle of a round. In some games you can choose to watch a short ad to continue a run, once per run. This is not an emulator and not a set of licensed remakes.
 - **Note:** The one-off Remove ads purchase is not live yet, so this card does not mention it. It stays on the roadmap as planned.
@@ -67,12 +83,16 @@
 
 ## Roadmap
 
-*Site lanes: **Released** (`now`, grouped under **v1.0**), **Next update** (`next`), **Coming after that** (`later`), **One-off purchase** (`purchase`). `next` was **On the bench** and `later` was **After launch** until the post-1.0 plan landed (2026-12-11). Remove ads is not in that timeline (James, 2026-11-22) and is not live.*
+*Site lanes: **Released** (`now`, grouped **v1.1** then **v1.0**), **Next update** (`next`, empty and hidden), **Coming after that** (`later`), **One-off purchase** (`purchase`). 1.1 went live on both stores on 2026-12-23. Remove ads is not in that timeline (James, 2026-11-22) and is not live.*
 
 ### Released
 
 | Feature | Status | Notes |
 |---------|--------|--------|
+| How-to-play cards | Released | Public heading `v1.1`. A short card before each game with the goal, the rules and the controls, which you can turn off once you know them. |
+| Two players, one device | Released | `v1.1`. Same phone or tablet. Take turns in Shattered Earth, or head to head in Paddle & Pixel. Two-player matches stay off the score tables. |
+| Your stats and name | Released | `v1.1`. Games played, time played, best in each game, favourite, streaks, kept on the phone. Initials become the player name. |
+| Clearer game screens | Released | `v1.1`. Wave and level labels, a one-line summary on each hub tile, a featured game of the day, and a privacy link on the hub. |
 | Available on Google Play and the App Store | Released | Out on Android and iPhone, released on both stores together. Public heading `v1.0`. |
 | Arcade cabinet interface | Released | Phosphor-green display, optional scanlines, central hub for launching each game. |
 | Local high-score tables | Released | Three-letter initials, stored only on the phone. |
@@ -85,16 +105,11 @@
 
 ### Next update
 
-| Feature | Status | Notes |
-|---------|--------|--------|
-| How-to-play cards | Ready | In testing until 1.1 is on the stores. A short card before each game with the goal, the rules and the controls, which you can turn off once you know them. |
-| Two players, one device | Ready | In testing. Same phone or tablet. Take turns in Shattered Earth, or head to head in Paddle & Pixel. Two-player matches stay off the score tables. |
-| Your stats and name | Ready | In testing. Games played, time played, best in each game, favourite, streaks, kept on the phone. Initials become the player name. |
-| Clearer game screens | Ready | In testing. Wave and level labels, a one-line summary on each hub tile, a featured game of the day, and a privacy link on the hub. |
+*(empty — the lane stays in frontmatter so the next item can land here)*
 
 ### Coming after that
 
-No separate iPad app (James, 2026-11-25). Same-device two-player on a phone or tablet is in **Next update**.
+No separate iPad app (James, 2026-11-25). Same-device two-player on a phone or tablet shipped in **v1.1**.
 
 | Feature | Status | Notes |
 |---------|--------|--------|
